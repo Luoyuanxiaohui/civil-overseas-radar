@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027年1月1日",
   "jobs": [
     {
       "id": "20261230-01",
@@ -218,24 +218,6 @@
       "found_date": "2026-12-30"
     },
     {
-      "id": "20261230-13",
-      "type": "海外企业",
-      "title_zh": "Bachy Soletanche 新加坡 岩土工程师（ERSS/基础）",
-      "title_en": "Geotechnical Engineer",
-      "institution": "Bachy Soletanche Singapore Pte. Ltd.",
-      "country": "新加坡",
-      "field": "土木工程、岩土工程",
-      "dept": "新加坡全岛",
-      "summary": "负责岩土与结构工程设计、向当局提交设计文件、协调当局与内部团队岩土事宜、监督工程顾问。2026-12-01发布，2026-12-31截止。",
-      "requirements": "土木及/或岩土工程学位或硕士（BCA或PEB认可）；5年ERSS与楼宇工程（含基础）岩土设计经验；具地铁/LTA项目经验。",
-      "contract": "原文列月薪新币7,000–9,000元（以原文为准）。",
-      "deadline": "2026-12-31",
-      "deadline_text": "",
-      "url": "https://www.mycareersfuture.gov.sg/job/building-construction/geotechnical-engineer-bachy-soletanche-singapore-494ce70470a6b2b8649111f6e6e66c3d",
-      "unverified": false,
-      "found_date": "2026-12-30"
-    },
-    {
       "id": "20261230-14",
       "type": "海外企业",
       "title_zh": "中土新加坡 高级地盘工程师（岩土/地下通道）",
@@ -306,6 +288,78 @@
       "url": "https://www.adzuna.com.au/details/6011398997",
       "unverified": true,
       "found_date": "2026-12-30"
+    },
+    {
+      "id": "20270101-01",
+      "type": "香港承建商",
+      "title_zh": "Ming Hing Waterworks 岩土工程师",
+      "title_en": "",
+      "institution": "Ming Hing Waterworks Engineering Co Ltd",
+      "country": "中国香港",
+      "field": "岩土工程、土木工程、地质",
+      "dept": "地盘办公室（Yau King Lane）",
+      "summary": "负责岩土工程设计、实施与技术往来，确保符合项目规格、安全标准与法定要求。2026年12月21日刊登（香港人才服务窗口）。",
+      "requirements": "岩土/土木/地质认可学位；至少10年相关经验；须为注册岩土工程师（RPE岩土界别）；可即时到职优先。签证/学历认证原文未列。",
+      "contract": "原文未列薪资；5/6天工作（长短周）、培训资助、医疗津贴、酌情花红。",
+      "deadline": null,
+      "deadline_text": "原文未列截止日期",
+      "url": "https://api-prod.talent.gov.hk/jobDetail/RECRUITL0608739214?lang=en_US&name=Geotechnical-Engineer",
+      "unverified": false,
+      "found_date": "2027-01-01"
+    },
+    {
+      "id": "20270101-02",
+      "type": "新加坡承建商",
+      "title_zh": "Koh Brothers 岩土工程师",
+      "title_en": "",
+      "institution": "KOH BROTHERS BUILDING & CIVIL ENGINEERING CONTRACTOR (PTE.) LTD.",
+      "country": "新加坡",
+      "field": "土木工程、地质",
+      "dept": "樟宜一带",
+      "summary": "岩土工程师，全职长期。2026年12月24日发布，2027年1月23日截止（MyCareersFuture）。",
+      "requirements": "土木工程或地质学位，须获新加坡PE Board及BCA认可；3年经验。海外学历须核对PEB/BCA认可名单，工作准证原文未列。",
+      "contract": "月薪新币3,500-6,000元（原文）。",
+      "deadline": "2027-01-23",
+      "deadline_text": "",
+      "url": "https://www.mycareersfuture.gov.sg/job/building-construction/geotechnical-engineer-koh-brothers-building-civil-engineering-contractor-c257f3f94b74ebbaa7664c4274f4075b",
+      "unverified": false,
+      "found_date": "2027-01-01"
+    },
+    {
+      "id": "20270101-03",
+      "type": "新加坡检测",
+      "title_zh": "Geonamics 岩土工程师",
+      "title_en": "",
+      "institution": "GEONAMICS (S) PTE LTD",
+      "country": "新加坡",
+      "field": "土木工程",
+      "dept": "5 Kwong Min Road",
+      "summary": "参与项目计划与协调、会议、地盘监督及客户联络。2026年12月16日发布，2027年1月15日截止；简历投 hr@geonamics.com.sg。",
+      "requirements": "土木工程学士或同等学历；2年经验。工作准证/学历认证原文未列。",
+      "contract": "月薪新币3,000-5,600元（原文）。",
+      "deadline": "2027-01-15",
+      "deadline_text": "",
+      "url": "https://www.mycareersfuture.gov.sg/job/geotechnical-engineer-geonamics-25e042bf589bf223e6dfec33221f12ed",
+      "unverified": false,
+      "found_date": "2027-01-01"
+    },
+    {
+      "id": "20270101-04",
+      "type": "澳门承建商",
+      "title_zh": "振耀建筑 土木工程师/助理土木工程师（急聘）",
+      "title_en": "",
+      "institution": "振耀建築有限公司",
+      "country": "中国澳门",
+      "field": "土木工程",
+      "dept": "澳门项目",
+      "summary": "负责组织施工、进度监督及管理；另招助理土木工程师。简历投 recruitment@genyield.com。",
+      "requirements": "土木工程学士或以上；土木工程师须为澳门土地工务局注册土木工程师，5年以上大型建筑项目经验（8年可应徵高级）；外地学历注册/工作许可原文未列。",
+      "contract": "原文未列薪资；年终双粮、有薪年假、医疗保险。",
+      "deadline": null,
+      "deadline_text": "原文未列截止日期，急聘",
+      "url": "https://www.jobscall.me/job/genyield",
+      "unverified": true,
+      "found_date": "2027-01-01"
     }
   ]
 }
