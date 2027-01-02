@@ -1,5 +1,5 @@
 {
-  "updated": "2027年1月1日",
+  "updated": "2027年1月2日",
   "jobs": [
     {
       "id": "20261230-01",
@@ -218,24 +218,6 @@
       "found_date": "2026-12-30"
     },
     {
-      "id": "20261230-14",
-      "type": "海外企业",
-      "title_zh": "中土新加坡 高级地盘工程师（岩土/地下通道）",
-      "title_en": "Senior Site Engineer",
-      "institution": "CCECC Singapore Pte. Ltd. 中土新加坡",
-      "country": "新加坡",
-      "field": "土木工程、岩土工程",
-      "dept": "新加坡全岛",
-      "summary": "确保岩土与地下通道建造工程安全、按时、按预算交付。2026-12-02发布，2027-01-01截止。",
-      "requirements": "土木/岩土工程或相关学位；至少5年LTA/HDB项目与地盘监督相关经验。",
-      "contract": "原文列月薪新币5,000–8,000元（以原文为准）。",
-      "deadline": "2027-01-01",
-      "deadline_text": "",
-      "url": "https://www.mycareersfuture.gov.sg/job/building-construction/senior-site-engineer-ccecc-singapore-fb570ec80167a66b28dcaf9fce3bff9e",
-      "unverified": false,
-      "found_date": "2026-12-30"
-    },
-    {
       "id": "20261230-15",
       "type": "海外企业",
       "title_zh": "Egis 悉尼 高级岩土工程师（隧道与地层移动，高铁项目）",
@@ -360,6 +342,24 @@
       "url": "https://www.jobscall.me/job/genyield",
       "unverified": true,
       "found_date": "2027-01-01"
+    },
+    {
+      "id": "20270102-01",
+      "type": "海外企业",
+      "title_zh": "Array Technologies 结构工程师（工业可再生能源基础，澳洲远程）",
+      "title_en": "Structural Engineer – Industrial Renewable Foundations",
+      "institution": "Array Technologies",
+      "country": "澳大利亚",
+      "field": "土木工程、岩土工程",
+      "dept": "Australia - Remote",
+      "summary": "工业可再生能源项目基础结构设计；聚合站标注2027-01-02发布，未检索到官方招聘页，待核实。",
+      "requirements": "土木、结构或岩土工程学士学位；至少5年基础设计与岩土报告解读经验，需桩基荷载试验、桩基设计经验，熟悉Civil 3D/AutoCAD或GIS平台及澳大利亚结构规范。注册、学位认证及签证/工作权要求原文未注明，投递前请核实海外学位认证与工作权。",
+      "contract": "原文未列薪资与合同类型。",
+      "deadline": null,
+      "deadline_text": "原文未注明截止日期",
+      "url": "https://www.inclimate.com/jobs/893256de-d0bd-4786-864b-23a3d78e7554/structural-engineer-industrial-renewable-foundations-array-technologies-StructuralEngineerIndustrialRenewableFoundationsR101035",
+      "unverified": true,
+      "found_date": "2027-01-02"
     }
   ]
 }
